@@ -18,7 +18,7 @@ Currently interested in:
 - **Frontend:** React, Next.js, HTML, CSS
 - **Backend:** Node.js, NestJS, Express
 - **APIs:** REST, GraphQL
-- **Tools:** Git, GitHub, Docker (learning)
+- **Tools:** Git, GitHub, Docker 
 
 ---
 
